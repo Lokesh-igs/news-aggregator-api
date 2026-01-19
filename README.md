@@ -16,19 +16,18 @@ Step:1
  
  1.Register api 
 
-   method:POST
+   Method:POST
    URL:http://localhost:3000/api/auth/register
-   body:{"email":"test@mail.com","password":"123456"}
-
-   response will be like:{
+   Body:{"email":"test@mail.com","password":"123456"}
+   Response:{
     "message": "User registered"
     }
 
 2.Login api
 
-    method:Post
+    Method:Post
     URL:http://localhost:3000/api/auth/login
-    body:{
+    Body:{
     "email": "test@mail.com",
     "password": "123456"
     }
@@ -39,25 +38,24 @@ Step:1
  3.set preference api to set preference category for the particular user,
     have to provide valid token from login api in the header section.
 
-  Method:Post
-  URL:http://localhost:3000/api/news/preferences
-  Header : Authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InRlc3RAbWFpbC5jb20iLCJpYXQiOjE3Njg4MzE0NDcsImV4cCI6MTc2ODgzNTA0N30.EX20WN6Mfd8z4wqan0BIFc8AZFLSp0yrcxew9QWz5xQ
-  Body: {
-    "preferences": [
-        "technology",
-        "sports"
-    ]
-    }
-    response:{
-    "message": "Preferences updated"
-    }   
+    Method:Post
+    URL:http://localhost:3000/api/news/preferences
+    Header : Authorization:Bearer 
+    Body: {
+            "preferences": [
+                "technology",
+                "sports"
+            ]
+            }
+    Response:{
+            "message": "Preferences updated"
+            }   
 
 4. To get all the news.
     have to provide valid token from login api in the header section.
-  Method:get
-  URL:http://localhost:3000/api/news
-  Header : Authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InRlc3RAbWFpbC5jb20iLCJpYXQiOjE3Njg4MzE0NDcsImV4cCI6MTc2ODgzNTA0N30.EX20WN6Mfd8z4wqan0BIFc8AZFLSp0yrcxew9QWz5xQ
-  response:will get all the news articles
+    Method:get
+    URL:http://localhost:3000/api/news
+    Header : Authorization:Bearer 
 
 
 
